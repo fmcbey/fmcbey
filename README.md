@@ -1,4 +1,4 @@
-# Hi, I'm Fatih Mucahid Cucu 👋
+# Hi, I'm Fatih Mücahid Cücü 👋
 
 **Data Analytics & Reporting professional** with 5+ years at a major Turkish fashion retailer, transitioning into **Applied ML / AI Engineering**.
 
@@ -32,6 +32,9 @@ End-to-end ML pipeline for daily revenue forecasting across 241 retail stores. P
 
 ### [shift-planner](https://github.com/fmcbey/shift-planner)
 Automated staff shift scheduling using Google OR-Tools constraint programming. Replaces 2-3 hours of manual planning with optimized schedules generated in **under 3 minutes**.
+
+### [retail-rag-assistant](https://github.com/fmcbey/retail-rag-assistant)
+RAG-powered retail knowledge assistant using LangChain, ChromaDB, and LLM integration. Answers product, inventory, and sales questions from unstructured retail documents.
 
 ---
 
